@@ -1,0 +1,388 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		046FCC3B892DE068AB890C9E /* PromptRunView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5E2EB1208C716D570178ECC /* PromptRunView.swift */; };
+		1296DBB35423E4220D04F93D /* OpenRouterClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C8E1498637BAC26F634D07C /* OpenRouterClient.swift */; };
+		425CB08ED9A32A6A324837D5 /* LangfuseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84C79F823A7C1E08FC67725C /* LangfuseClient.swift */; };
+		494E333C85202E94683B4A5A /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 966C749791F893A02DF1257B /* AppConfig.swift */; };
+		6051125D86EC946532B8CFC7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F5314C63F392A0583EC90066 /* Assets.xcassets */; };
+		6F896F6EF4FD313B4DF25B08 /* TagNamespace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0679F60DFCBD8311F2169CBC /* TagNamespace.swift */; };
+		A4E76C40A3BDC025317FADE6 /* PromptShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 658EB9B8B5572B45DDFA611E /* PromptShape.swift */; };
+		AE3F8248B9656532081619BA /* LuminanceApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7A09CE5D97509DB12DA0535 /* LuminanceApp.swift */; };
+		C5B6D89D4EAF0942B71C6648 /* PromptListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CDDFBB1B2D0381F695FBF91 /* PromptListView.swift */; };
+		C5DB00D520D25BD558F63EEB /* TemplateRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DDF4DF7ABFCDDB73766830D /* TemplateRenderer.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0679F60DFCBD8311F2169CBC /* TagNamespace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagNamespace.swift; sourceTree = "<group>"; };
+		0698F79E5C8343FC9735EAA5 /* Luminance.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Luminance.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DDF4DF7ABFCDDB73766830D /* TemplateRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplateRenderer.swift; sourceTree = "<group>"; };
+		3C8E1498637BAC26F634D07C /* OpenRouterClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenRouterClient.swift; sourceTree = "<group>"; };
+		5CDDFBB1B2D0381F695FBF91 /* PromptListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptListView.swift; sourceTree = "<group>"; };
+		658EB9B8B5572B45DDFA611E /* PromptShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptShape.swift; sourceTree = "<group>"; };
+		84C79F823A7C1E08FC67725C /* LangfuseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LangfuseClient.swift; sourceTree = "<group>"; };
+		966C749791F893A02DF1257B /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		C5E2EB1208C716D570178ECC /* PromptRunView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptRunView.swift; sourceTree = "<group>"; };
+		CF877942DC01820E40A276E5 /* Luminance-Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Luminance-Secrets.xcconfig"; sourceTree = "<group>"; };
+		E7A09CE5D97509DB12DA0535 /* LuminanceApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LuminanceApp.swift; sourceTree = "<group>"; };
+		F5314C63F392A0583EC90066 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		43F3BAA2ADD00E374BDF0995 /* Luminance */ = {
+			isa = PBXGroup;
+			children = (
+				8C9058CAECA9A4FD053A04A7 /* Features */,
+				DC38E5EA3439A6DE588EFDDD /* Networking */,
+				9987455453F47906E2F2AB9D /* PromptFlowKit */,
+				966C749791F893A02DF1257B /* AppConfig.swift */,
+				F5314C63F392A0583EC90066 /* Assets.xcassets */,
+				CF877942DC01820E40A276E5 /* Luminance-Secrets.xcconfig */,
+				E7A09CE5D97509DB12DA0535 /* LuminanceApp.swift */,
+			);
+			path = Luminance;
+			sourceTree = "<group>";
+		};
+		47665D7F154EABE336E806D1 /* PromptList */ = {
+			isa = PBXGroup;
+			children = (
+				5CDDFBB1B2D0381F695FBF91 /* PromptListView.swift */,
+			);
+			path = PromptList;
+			sourceTree = "<group>";
+		};
+		8C9058CAECA9A4FD053A04A7 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				47665D7F154EABE336E806D1 /* PromptList */,
+				E4A10D2FE19B35A1BCCE6BFB /* Run */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		9987455453F47906E2F2AB9D /* PromptFlowKit */ = {
+			isa = PBXGroup;
+			children = (
+				84C79F823A7C1E08FC67725C /* LangfuseClient.swift */,
+				658EB9B8B5572B45DDFA611E /* PromptShape.swift */,
+				0679F60DFCBD8311F2169CBC /* TagNamespace.swift */,
+				0DDF4DF7ABFCDDB73766830D /* TemplateRenderer.swift */,
+			);
+			path = PromptFlowKit;
+			sourceTree = "<group>";
+		};
+		A14ACBB0A55EC8395AF1DD4A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0698F79E5C8343FC9735EAA5 /* Luminance.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B3883870636D12279F23020E = {
+			isa = PBXGroup;
+			children = (
+				43F3BAA2ADD00E374BDF0995 /* Luminance */,
+				A14ACBB0A55EC8395AF1DD4A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DC38E5EA3439A6DE588EFDDD /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				3C8E1498637BAC26F634D07C /* OpenRouterClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		E4A10D2FE19B35A1BCCE6BFB /* Run */ = {
+			isa = PBXGroup;
+			children = (
+				C5E2EB1208C716D570178ECC /* PromptRunView.swift */,
+			);
+			path = Run;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4A5DD5369CDF6F17678837CC /* Luminance */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE7B71AA3232A59A43E26630 /* Build configuration list for PBXNativeTarget "Luminance" */;
+			buildPhases = (
+				D82EDF56E8E537D2A434BC0E /* Sources */,
+				F29A5C63D6E348C7A2B9EB45 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Luminance;
+			packageProductDependencies = (
+			);
+			productName = Luminance;
+			productReference = 0698F79E5C8343FC9735EAA5 /* Luminance.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8C985358E60DB7807F705702 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4A5DD5369CDF6F17678837CC = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D93B9AA2C240B027C417E840 /* Build configuration list for PBXProject "Luminance" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B3883870636D12279F23020E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4A5DD5369CDF6F17678837CC /* Luminance */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F29A5C63D6E348C7A2B9EB45 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6051125D86EC946532B8CFC7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D82EDF56E8E537D2A434BC0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				494E333C85202E94683B4A5A /* AppConfig.swift in Sources */,
+				425CB08ED9A32A6A324837D5 /* LangfuseClient.swift in Sources */,
+				AE3F8248B9656532081619BA /* LuminanceApp.swift in Sources */,
+				1296DBB35423E4220D04F93D /* OpenRouterClient.swift in Sources */,
+				C5B6D89D4EAF0942B71C6648 /* PromptListView.swift in Sources */,
+				046FCC3B892DE068AB890C9E /* PromptRunView.swift in Sources */,
+				A4E76C40A3BDC025317FADE6 /* PromptShape.swift in Sources */,
+				6F896F6EF4FD313B4DF25B08 /* TagNamespace.swift in Sources */,
+				C5DB00D520D25BD558F63EEB /* TemplateRenderer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0FAB2363AD20E3C1763D5674 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CF877942DC01820E40A276E5 /* Luminance-Secrets.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Luminance/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eva.luminance;
+				PRODUCT_NAME = Luminance;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9F15994E876AB09CC912460C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		BBF6528C3EEEE828390A35D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CF877942DC01820E40A276E5 /* Luminance-Secrets.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Luminance/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eva.luminance;
+				PRODUCT_NAME = Luminance;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E3140BE2CB8C101EA853EAC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D93B9AA2C240B027C417E840 /* Build configuration list for PBXProject "Luminance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3140BE2CB8C101EA853EAC5 /* Debug */,
+				9F15994E876AB09CC912460C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE7B71AA3232A59A43E26630 /* Build configuration list for PBXNativeTarget "Luminance" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBF6528C3EEEE828390A35D5 /* Debug */,
+				0FAB2363AD20E3C1763D5674 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8C985358E60DB7807F705702 /* Project object */;
+}

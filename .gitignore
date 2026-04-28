@@ -1,0 +1,25 @@
+# Xcode
+build/
+DerivedData/
+*.xcworkspace/xcuserdata
+*.xcodeproj/xcuserdata
+*.xcodeproj/project.xcworkspace/xcuserdata
+*.swiftpm/
+.swiftpm/
+
+# Generated
+Luminance/Generated-Info.plist
+
+# Build-time secrets — never commit
+Luminance/Luminance-Secrets.xcconfig
+
+# macOS
+.DS_Store
+
+# Keys (never)
+*.p8
+*.cer
+*.mobileprovision
+
+# Misc
+*.log
