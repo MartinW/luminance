@@ -21,6 +21,10 @@ final class PromptRunViewModel {
     /// to the model for the next edit.
     private(set) var conversation: [ImageTurn] = []
     private(set) var prompt: Prompt?
+    /// Session ID forwarded to Langfuse via OpenRouter Broadcast. Minted on
+    /// each fresh generation and reused across edits so the create and all
+    /// follow-up edits cluster into one Langfuse session.
+    private(set) var sessionId: String?
 
     let promptName: String
 
@@ -63,7 +67,8 @@ final class PromptRunViewModel {
         // Reset the conversation each time the user hits Generate so previous
         // edit chains don't bleed into a fresh run.
         conversation = [opening]
-        await runOnce(openRouter: openRouter)
+        sessionId = UUID().uuidString
+        await runOnce(openRouter: openRouter, traceName: "create-image")
     }
 
     /// Follow-up edit — append the user's edit instruction and re-run.
@@ -73,12 +78,21 @@ final class PromptRunViewModel {
         stage = .generating
         conversation.append(.user(trimmed))
         pendingEdit = ""
-        await runOnce(openRouter: openRouter)
+        await runOnce(openRouter: openRouter, traceName: "edit-image")
     }
 
-    private func runOnce(openRouter: OpenRouterImageClient) async {
+    private func runOnce(openRouter: OpenRouterImageClient, traceName: String) async {
+        // sessionId is set by generate() before the first call and reused
+        // across edits. Fall back to a fresh UUID just in case sendEdit
+        // somehow runs first — keeps the trace shape valid.
+        let session = sessionId ?? UUID().uuidString
         do {
-            let assistant = try await openRouter.generate(conversation: conversation)
+            let assistant = try await openRouter.generate(
+                conversation: conversation,
+                sessionId: session,
+                userId: AppConfig.userId,
+                traceName: traceName
+            )
             conversation.append(.assistant(assistant))
             stage = .done
         } catch {
@@ -298,6 +312,7 @@ extension PromptRunViewModel {
     /// Drop the conversation so the variables form re-appears for a fresh run.
     func resetConversation() {
         conversation = []
+        sessionId = nil
         stage = .ready
     }
 }

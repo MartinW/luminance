@@ -26,12 +26,26 @@ actor OpenRouterImageClient {
     /// Run one generation or edit. Returns the conversation turn produced by
     /// the model, ready to be appended to the conversation history before the
     /// next user edit instruction.
+    ///
+    /// Observability fields (`sessionId`, `userId`, `traceName`) are forwarded
+    /// to Langfuse via OpenRouter's Broadcast feature. Pass the same
+    /// `sessionId` for the create call and every subsequent edit so they
+    /// group into one Langfuse session.
     func generate(model: String = "google/gemini-2.5-flash-image",
-                  conversation: [ImageTurn]) async throws -> ImageAssistantTurn {
+                  conversation: [ImageTurn],
+                  sessionId: String,
+                  userId: String,
+                  traceName: String) async throws -> ImageAssistantTurn {
         let body = ChatRequest(
             model: model,
             messages: conversation.map(\.wire),
-            modalities: ["image", "text"]
+            modalities: ["image", "text"],
+            user: userId,
+            session_id: sessionId,
+            trace: TraceMetadata(
+                trace_name: traceName,
+                app: "luminance"
+            )
         )
 
         let url = URL(string: "https://openrouter.ai/api/v1/chat/completions")!
@@ -112,6 +126,14 @@ private struct ChatRequest: Encodable, Sendable {
     let model: String
     let messages: [WireMessage]
     let modalities: [String]
+    let user: String
+    let session_id: String
+    let trace: TraceMetadata
+}
+
+private struct TraceMetadata: Encodable, Sendable {
+    let trace_name: String
+    let app: String
 }
 
 struct WireMessage: Encodable, Sendable {
